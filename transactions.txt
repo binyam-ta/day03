@@ -1,0 +1,7 @@
+Abebe,250
+Belay,100
+Alex,150
+Chaltu,300
+Binyam,50
+Dawit,200
+Chernet,100

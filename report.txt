@@ -1,0 +1,9 @@
+Customer Spending Report
+------------------------------
+Chaltu: 300.00 ETB
+Abebe: 250.00 ETB
+Dawit: 200.00 ETB
+Alex: 150.00 ETB
+Belay: 100.00 ETB
+Chernet: 100.00 ETB
+Binyam: 50.00 ETB
