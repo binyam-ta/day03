@@ -1,0 +1,6 @@
+Paracetamol,20
+Amoxicillin,8
+Ibuprofen,15
+Vitamin C,15
+Insulin,12
+Aspirin,20
